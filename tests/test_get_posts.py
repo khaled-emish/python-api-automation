@@ -45,6 +45,8 @@ def test_get_posts_by_id(api_client, post_id):
     assert response.json()["id"] == post_id
 
 
+
+
 def test_get_non_existing_post(api_client):
 
     response = api_client["session"].get(
